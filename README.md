@@ -1,6 +1,7 @@
 <h1 align="center">☀️ Clima Tempo 🌧️</h1>
 <br>
-<img src="src/images/video/site.gif" alt="Screenshot Site" style="width:auto; height:auto;" align="center">
+<!-- <img src="src/images/video/site.gif" alt="Screenshot Site" style="width:auto; height:auto;" align="center"> -->
+<img src="src/images/screenshot-provisorio.png" alt="Screenshot Site" style="width:auto; height:auto;" align="center">
 <br>
 
 ## Sobre
