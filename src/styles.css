@@ -112,8 +112,18 @@ img {
 
 .search-paragraphy {
   color: var(--text-muted);
-  font-size: 0.98rem;
+  font-size: 1.2rem;
   line-height: 1.7;
+}
+
+.search-bottom-paragraphy {
+  color: var(--text-muted);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.search-bottom-paragraphy.hidden {
+  display: none;
 }
 
 .search-paragraphy.hidden {

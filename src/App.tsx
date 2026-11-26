@@ -112,7 +112,7 @@ function App() {
           </form>
 
           <p
-            className={`search-paragraphy sp-bottom ${
+            className={`search-bottom-paragraphy sp-bottom ${
               isResultVisible ? "hidden" : ""
             }`}
           >
